@@ -1,0 +1,10 @@
+# pastas gerais/vendor/
+/vendor/
+
+/logs/
+
+# banco de dados
+*.sql
+
+# sistema
+*.env
